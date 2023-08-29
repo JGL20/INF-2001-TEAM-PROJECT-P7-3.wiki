@@ -21,5 +21,5 @@ Github handle: Tkowit\
 Roles: UI/UX Designer\
 \
 Edward Song Vin Hong - 2200641\
-Github handle: Edkaa
+Github handle: Edkaa\
 Roles: Tech Lead\
