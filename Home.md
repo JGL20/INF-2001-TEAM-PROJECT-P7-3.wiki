@@ -18,7 +18,7 @@ Roles: Business Analyst\
 \
 Tan Kowit - 2202004\
 Github handle: Tkowit\
-Roles: UX Designer\
+Roles: UI/UX Designer\
 \
 Edward Song Vin Hong - 2200641\
 Github handle: Edkaa
