@@ -2,25 +2,25 @@ Welcome to the INF-2001-TEAM-PROJECT-P7-3 wiki!\
 \
 Goh Geok Ling - 220261\
 Github handle: jgl20\
-Roles: \
+Roles: Team Leader\
 \
 Toh Sze Hui - 2202098\
 Github handle: Tszehui\
-Roles: \
+Roles: QA Engineer\
 \
 Kenneth Wang Yong Qi - 2203193\
 Github handle: kennethwyq\
-Roles: \
+Roles: Full-Stack Developer\
 \
 Rachel Poh Ying Xuan - 2202272\
 Github handle: rachelpyx\
-Roles: \
+Roles: Business Analyst\
 \
 Tan Kowit - 2202004\
 Github handle: Tkowit\
-Roles: \
+Roles: UX Designer\
 \
 Edward Song Vin Hong - 2200641\
 Github handle: Edkaa
-Roles: \
+Roles: Tech Lead\
 \
