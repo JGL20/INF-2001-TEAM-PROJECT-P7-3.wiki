@@ -2,7 +2,7 @@ Welcome to the INF-2001-TEAM-PROJECT-P7-3 wiki!\
 \
 Goh Geok Ling - 220261\
 Github handle: jgl20\
-Roles: Team Leader\
+Roles: Team Lead\
 \
 Toh Sze Hui - 2202098\
 Github handle: Tszehui\
@@ -23,4 +23,3 @@ Roles: UX Designer\
 Edward Song Vin Hong - 2200641\
 Github handle: Edkaa
 Roles: Tech Lead\
-\
