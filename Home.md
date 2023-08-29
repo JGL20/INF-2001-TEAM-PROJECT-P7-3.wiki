@@ -22,4 +22,4 @@ Roles: UI/UX Designer\
 \
 Edward Song Vin Hong - 2200641\
 Github handle: Edkaa\
-Roles: Tech Lead\
+Roles: Tech Lead
