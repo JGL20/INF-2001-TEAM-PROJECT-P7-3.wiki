@@ -1,0 +1,1 @@
+[INF2001 PROJECT TEAM CHARTER](https://docs.google.com/document/d/19RGslsHB9t7IdHx82CshJCM6q4-eQRoR/edit?usp=sharing&ouid=113372878954072484196&rtpof=true&sd=true)
