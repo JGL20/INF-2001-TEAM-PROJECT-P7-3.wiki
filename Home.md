@@ -1,6 +1,6 @@
 Welcome to the INF-2001-TEAM-PROJECT-P7-3 wiki!\
 \
-Goh Geok Ling - 220261\
+Goh Geok Ling - 2202614\
 Github handle: jgl20\
 Roles: Team Lead\
 \
